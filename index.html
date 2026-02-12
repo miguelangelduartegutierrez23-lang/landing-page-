@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitLife | Entrena y vive saludable</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h2 class="logo">FitLife</h2>
+
+    <nav class="nav">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+     <ul class="nav-links">
+  <li><a href="#inicio">Inicio</a></li>
+  <li><a href="#beneficios">Beneficios</a></li>
+  <li><a href="#planes">Planes</a></li>
+  <li><a href="#testimonios">Resultados</a></li>
+  <li><a href="#faq">FAQ</a></li>
+  <li><a href="#contacto">Contacto</a></li>
+</ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1>Entrena mejor, vive saludable</h1>
+      <h3>Rutinas personalizadas, progreso real y motivación diaria</h3>
+      <button class="contact-button">Empieza ahora</button>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="beneficios" id="beneficios">
+    <h2>¿Por qué elegir FitLife?</h2>
+
+    <div class="beneficios-container">
+      <div class="beneficio" onclick="toggleInfo(this)">
+        <h3>🏋️ Rutinas personalizadas</h3>
+        <p class="beneficio-info">
+          Planes de entrenamiento adaptados a tu nivel, objetivos y tiempo disponible.
+        </p>
+      </div>
+
+      <div class="beneficio" onclick="toggleInfo(this)">
+        <h3>📊 Seguimiento de progreso</h3>
+        <p class="beneficio-info">
+          Monitorea tu avance, mide resultados y mantente motivado semana a semana.
+        </p>
+      </div>
+
+      <div class="beneficio" onclick="toggleInfo(this)">
+        <h3>💪 Entrenadores certificados</h3>
+        <p class="beneficio-info">
+          Profesionales que te guían de forma segura y efectiva.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- CTA INTERMEDIO 1 -->
+<section class="cta-intermedio">
+  <h2>¿Listo para empezar tu cambio?</h2>
+  <p>Elige el plan que mejor se adapte a ti</p>
+  <button class="contact-button" onclick="irA('planes')">
+    Quiero empezar
+  </button>
+</section>
+<script>
+  function irA(id) {
+    document.getElementById(id).scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+</script>
+
+  <!-- PLANES -->
+  <section class="planes" id="planes">
+    <h2>Nuestros planes</h2>
+
+    <div class="planes-container">
+      <div class="plan-card" onclick="togglePlan(this)">
+        <h3>Básico</h3>
+        <p class="plan-resumen">Ideal para comenzar</p>
+
+        <div class="plan-detalle">
+          <h4>$20 / mes</h4>
+          <ul>
+            <li>✔ Rutinas generales</li>
+            <li>✔ Entrenamiento en casa</li>
+            <li>✔ 3 días por semana</li>
+            <li>✔ Guías PDF</li>
+            <li>✔ Seguimiento básico</li>
+            <li>✔ Acceso móvil</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="plan-card" onclick="togglePlan(this)">
+        <h3>Premium</h3>
+        <p class="plan-resumen">Resultados personalizados</p>
+
+        <div class="plan-detalle">
+          <h4>$45 / mes</h4>
+          <ul>
+            <li>✔ Rutinas personalizadas</li>
+            <li>✔ Entrenador certificado</li>
+            <li>✔ 5–6 días por semana</li>
+            <li>✔ Videollamadas</li>
+            <li>✔ Seguimiento avanzado</li>
+            <li>✔ Plan nutricional</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  </section>
+
+<!-- SEÑALES DE SEGURIDAD -->
+<section class="seguridad">
+  <h2>Señales de seguridad</h2>
+
+  <div class="seguridad-container">
+
+    <div class="seg-item" onclick="toggleSeg(this)">
+      <h3>🔒 Pago 100% seguro</h3>
+      <p>
+        Utilizamos plataformas de pago certificadas y encriptación SSL para proteger todas las transacciones.
+      </p>
+    </div>
+
+    <div class="seg-item" onclick="toggleSeg(this)">
+      <h3>🔐 Tus datos están protegidos</h3>
+      <p>
+        Tu información personal nunca será compartida con terceros y se almacena de forma segura.
+      </p>
+    </div>
+
+    <div class="seg-item" onclick="toggleSeg(this)">
+      <h3>📄 Política de privacidad</h3>
+      <p>
+        Cumplimos con normas de protección de datos y puedes consultar nuestras políticas en cualquier momento.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  function toggleSeg(element) {
+    element.classList.toggle("active");
+  }
+</script>
+  <!-- TESTIMONIOS -->
+<section class="testimonios" id="testimonios">
+  <h2>Resultados reales de nuestra comunidad</h2>
+
+  <div class="testimonios-container">
+    <div class="testimonio">
+      <p>"Bajé 6 kg en 2 meses entrenando desde casa. FitLife me cambió la rutina."</p>
+      <h4>— Laura M.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonio">
+      <p>"Nunca había sido constante hasta que empecé con el plan Premium."</p>
+      <h4>— Andrés R.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonio">
+      <p>"Las rutinas son claras y el seguimiento motiva muchísimo."</p>
+      <h4>— Camila G.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonio">
+      <p>"Entrenar con un plan personalizado marcó la diferencia."</p>
+      <h4>— Juan P.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonio">
+      <p>"En 3 meses mejoré fuerza y resistencia sin ir al gym."</p>
+      <h4>— Sebastián L.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonio">
+      <p>"La app es fácil y el acompañamiento es real."</p>
+      <h4>— Daniela C.</h4>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+  </div>
+</section>
+<!-- CREDIBILIDAD -->
+<section class="credibilidad">
+  <h2>Entrena con confianza</h2>
+
+  <div class="credibilidad-container">
+    <div class="cred-item" onclick="toggleCred(this)">
+      ✔ Profesionales certificados<br>
+      <small>+10 entrenadores avalados</small>
+    </div>
+
+    <div class="cred-item" onclick="toggleCred(this)">
+      ✔ Metodología comprobada<br>
+      <small>Usada por +500 usuarios</small>
+    </div>
+
+    <div class="cred-item" onclick="toggleCred(this)">
+      ✔ Resultados medibles<br>
+      <small>Casos reales en 8–12 semanas</small>
+    </div>
+
+    <div class="cred-item" onclick="toggleCred(this)">
+      ✔ Experiencia real<br>
+      <small>Más de 3 años entrenando online</small>
+    </div>
+  </div>
+</section>
+
+<!-- JS (DENTRO DEL MISMO HTML) -->
+<script>
+  function toggleCred(element) {
+    element.classList.toggle("active");
+  }
+</script>
+<!-- CÓMO FUNCIONA -->
+<section class="flujo" id="como-funciona">
+  <h2>¿Cómo funciona FitLife?</h2>
+
+  <div class="flujo-container">
+    <div class="paso">
+      <span class="numero">1</span>
+      <h3>Registro</h3>
+      <p>Crea tu cuenta en minutos y cuéntanos tus objetivos.</p>
+    </div>
+
+    <div class="paso">
+      <span class="numero">2</span>
+      <h3>Selección</h3>
+      <p>Elige el plan que mejor se adapte a tu estilo de vida.</p>
+    </div>
+
+    <div class="paso">
+      <span class="numero">3</span>
+      <h3>Entrena</h3>
+      <p>Empieza a entrenar con rutinas guiadas y seguimiento real.</p>
+    </div>
+  </div>
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <h2>Preguntas Frecuentes</h2>
+
+  <div class="faq-container">
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <h3>¿Puedo cancelar cuando quiera?</h3>
+      <p>Sí. Puedes cancelar tu plan en cualquier momento sin penalizaciones.</p>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <h3>¿Funciona para principiantes?</h3>
+      <p>Totalmente. Adaptamos las rutinas a tu nivel actual.</p>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <h3>¿Necesito gimnasio?</h3>
+      <p>No. Puedes entrenar desde casa o en gimnasio, tú eliges.</p>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <h3>¿Cuánto tiempo tarda en verse resultados?</h3>
+      <p>La mayoría nota cambios entre 4 y 8 semanas con constancia.</p>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+  <h3>¿Necesito equipo?</h3>
+  <p>No es obligatorio. Puedes entrenar solo con tu peso corporal o usar equipo si lo tienes.</p>
+</div>
+
+<div class="faq-item" onclick="toggleFaq(this)">
+  <h3>¿Funciona en celular?</h3>
+  <p>Sí. La plataforma está optimizada para móviles, tablets y computadora.</p>
+</div>
+  </div>
+</section>
+
+<script>
+  function toggleFaq(element) {
+    element.classList.toggle("active");
+  }
+</script>
+
+ 
+   <!-- CONTACTO -->
+<section id="contacto" class="cta">
+  <h2>Contacto</h2>
+  <p>Escríbenos y empieza tu cambio hoy</p>
+  <button class="contact-button" id="btn-contactar">Contáctanos</button>
+
+  <!-- FORMULARIO OCULTO -->
+  <form id="form-contacto" style="display:none;" onsubmit="enviarWhatsApp(event)">
+    
+    <input type="text" id="nombre" placeholder="Tu nombre" required>
+    <input type="email" id="correo" placeholder="Tu correo" required>
+
+    <!-- SELECCIÓN DE PLAN -->
+    <label>Elige tu plan:</label>
+    <select id="plan" required>
+      <option value="">Selecciona un plan</option>
+      <option value="Básico">Plan Básico</option>
+      <option value="Premium">Plan Premium</option>
+    </select>
+
+    <button type="submit" class="contact-button">Enviar información</button>
+    <button type="button" class="contact-button" id="btn-cerrar">Cerrar</button>
+  </form>
+</section>
+
+<script>
+  const btnContactar = document.getElementById("btn-contactar");
+  const formContacto = document.getElementById("form-contacto");
+  const btnCerrar = document.getElementById("btn-cerrar");
+
+  // Mostrar formulario
+  btnContactar.addEventListener("click", () => {
+    formContacto.style.display = "block";
+    btnContactar.style.display = "none";
+  });
+
+  // Cerrar formulario
+  btnCerrar.addEventListener("click", () => {
+    formContacto.style.display = "none";
+    btnContactar.style.display = "inline-block";
+  });
+
+  function enviarWhatsApp(event) {
+    event.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+    const correo = document.getElementById("correo").value;
+    const plan = document.getElementById("plan").value;
+
+    const numeroWhats = "573171169310";
+
+    const mensaje = 
+      `Hola, quiero registrarme:\n` +
+      `Nombre: ${nombre}\n` +
+      `Correo: ${correo}\n` +
+      `Elijo plan: ${plan}`;
+
+    const url = `https://wa.me/${numeroWhats}?text=${encodeURIComponent(mensaje)}`;
+    window.open(url, "_blank");
+
+    formContacto.reset();
+    formContacto.style.display = "none";
+    btnContactar.style.display = "inline-block";
+  }
+</script>
+<!-- JS que activa beneficios y planes -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const beneficios = document.querySelectorAll(".beneficio");
+  beneficios.forEach(b => {
+    b.addEventListener("click", () => {
+      b.classList.toggle("active");
+    });
+  });
+
+  const planes = document.querySelectorAll(".plan-card");
+  planes.forEach(p => {
+    p.addEventListener("click", () => {
+      p.classList.toggle("active");
+    });
+  });
+});
+</script>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <p class="footer-copy">
+      © 2026 FitLife - Todos los derechos reservados
+    </p>
+
+    <p class="footer-disclaimer">
+      Este sitio web no representa una empresa oficial. 
+      Es un proyecto independiente con fines educativos y demostrativos.
+    </p>
+
+    <div class="footer-links">
+      <a href="#">Política de privacidad</a>
+      <a href="#">Términos y condiciones</a>
+    </div>
+
+    <div class="footer-contacto">
+      <p>Email: contacto@fitlife.com</p>
+      <p>WhatsApp: +57 317 116 9310</p>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
